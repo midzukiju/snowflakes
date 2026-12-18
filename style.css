@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1f1f1f;
+    color: white;
+    font-size: 58px;
+}
+
+span {
+    position: absolute;
+    left: 250px;
+    top: 50px;
+    line-height: 0;
+    letter-spacing: 0;
+    animation: fall linear 5s;
+}
+
+@keyframes fall{
+    from {
+        top: -20px;
+        transform: rotate(0deg);
+    }
+    to {
+        top: 100%;
+        transform: rotate(720deg);
+    }
+}
